@@ -3,6 +3,13 @@
 ***
 ### **_This project created to demonstrate my knowledge and skills in Automation Testing._**
 ***
+### _About_
+The project demonstates a smart automation infrastructure. It is built in hierarchy order of modules. The modules contain number of classes with methods.
+There are main/common/helpers/actions/page_object modules.
+In this way, the tests can be created in very simple way with a minimum lines of code.
+Also the infrastructure allows to work with differend kinds of applications.
+**Big advantage of the infrastructure is that it can be easy maintained!**
+
 ### _Project Overview_
 
 The project is an example of infrastructure for automation testing of different kinds of applications:
@@ -44,5 +51,6 @@ The project is an example of infrastructure for automation testing of different 
 These tests can be developed in a very simple way, due to a lot of work with the infrastructure.
 [[Sanity Tests]](https://github.com/sashka999/FullStackFinalProject/tree/master/src/test/java/SanityTests)
 
-
-
+### _Known Issues:_
+Sometimes can be conflicts with some dependencies the applications are using.
+Hence, the project is for DEMO purpose only. In production it should be divided into several projects.
