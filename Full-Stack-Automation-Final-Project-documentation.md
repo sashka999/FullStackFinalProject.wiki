@@ -1,5 +1,5 @@
 ## **[Full Stack Automation Final Project](https://github.com/sashka999/FullStackFinalProject)**
-
+[Short Video - Demonstration](https://drive.google.com/file/d/1HUhmeAWtCCqhw6uNdSR35ZZSeCPnwSyG/view?usp=sharing)
 ***
 ### **_This project created to demonstrate my knowledge and skills in Automation Testing._**
 ***
@@ -40,7 +40,7 @@ The project is an example of infrastructure for automation testing of different 
 * Electron application
 * Windows calculator - Desktop application
 
-### _Tools used in the project:_
+### _Tools & Frameworks used in the project:_
 * TestNG - Testing Framework
 * Listeners - interface used to generate logs and customize the TestNG reports
 * MySQL Free Online DB - used for login to Grafana web page
